@@ -39,7 +39,7 @@ export default function Home() {
       </div>
       <div className="text-center text-sm mt-8">
         <Link href="https://github.com/bpluhar" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:text-blue-600">
-          Made by Brian Pluhar
+          made by me!
         </Link>
       </div>
     </div>
